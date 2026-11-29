@@ -4,9 +4,6 @@ Dairy Farm Contract Analysis: Current vs Proposed Milk Supply Contract
 A bookkeeping-to-insight project: using five years of a dairy farm's delivery records to compare its current milk supply contract against a proposed one, ahead of contract negotiations.
 
 Confidentiality note: The farm is referred to as "Joy Farm" and the buyer as a "Kenyan milk processor". The raw delivery data is client-confidential and is not included in this repository.
-<img width="1599" height="1099" alt="Joy Farm Dairy Analysis" src="https://github.com/user-attachments/assets/8a360229-8be3-4034-a17c-6745b55e7a61" />
-<img width="2600" height="1200" alt="Joy Farm Contract Comparison" src="https://github.com/user-attachments/assets/c2d3970b-2b2e-4878-ba98-7cab14ecdb3f" />
-
 
 
 Current vs proposed contract
@@ -26,7 +23,7 @@ Quantity	Volume of milk delivered
 Butterfat (BFT)	Fat content of the milk
 Total Plate Count (TPC)	Bacterial load; an indicator of hygiene and cooling
 Aflatoxin (AFM)	Mycotoxin contamination, linked to feed quality
-
+<img width="1599" height="1099" alt="Joy Farm Dairy Analysis" src="https://github.com/user-attachments/assets/8a360229-8be3-4034-a17c-6745b55e7a61" />
 These four are driven by the farm's own herd, feed and handling practices, so they determine the quality premiums and revenue the farm actually earns. The contracts contain other items as well, but those are not covered here. The conclusions apply only to these four parameters and should not be read as a full valuation of either contract. Results will differ from farm to farm.
 
 Workflow
@@ -72,7 +69,7 @@ Total price per litre (KES)	54	52
 Revenue at average delivery (KES)	121,230	116,740
 
 Total price = base price + the three bonuses. Revenue = total price × average quantity.
-
+<img width="2600" height="1200" alt="Joy Farm Contract Comparison" src="https://github.com/user-attachments/assets/c2d3970b-2b2e-4878-ba98-7cab14ecdb3f" />
 Findings
 The proposed contract pays less on these four parameters. Revenue per average delivery falls from KES 121,230 to KES 116,740, a reduction of KES 4,490 (about 3.7%).
 The higher base price does not make up for the lost bonuses. The base price rises by KES 4, but the aflatoxin bonus swings from +3 to -1 (a KES 4 swing) and the butterfat bonus drops from +2 to 0, leaving a net change of -KES 2 per litre.
