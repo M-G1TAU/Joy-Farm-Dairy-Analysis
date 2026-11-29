@@ -5,6 +5,8 @@ A bookkeeping-to-insight project: using five years of a dairy farm's delivery re
 
 Confidentiality note: The farm is referred to as "Joy Farm" and the buyer as a "Kenyan milk processor". The raw delivery data is client-confidential and is not included in this repository.
 <img width="1599" height="1099" alt="Joy Farm Dairy Analysis" src="https://github.com/user-attachments/assets/8a360229-8be3-4034-a17c-6745b55e7a61" />
+<img width="2600" height="1200" alt="Joy Farm Contract Comparison" src="https://github.com/user-attachments/assets/c2d3970b-2b2e-4878-ba98-7cab14ecdb3f" />
+
 
 
 Current vs proposed contract
